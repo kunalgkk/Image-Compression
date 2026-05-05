@@ -1,0 +1,22 @@
+image-compression-kmeans/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+│
+├── config/
+│   └── settings.py
+│
+├── core/
+│   ├── compressor.py
+│   ├── metrics.py
+│   └── utils.py
+│
+├── models/
+│   └── kmeans_model.py
+│
+├── input/
+│   └── sample.jpg
+│
+└── output/
+    └── compressed/
