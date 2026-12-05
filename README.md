@@ -35,7 +35,7 @@ An unsupervised machine learning project that compresses images by **colour quan
 
 | Original | K = 4 colours | K = 16 colours | K = 64 colours |
 |:426KB:|:435KB:|:379KB:|:279KB:|
-| <img src="kmeans/Kunal Project exbhition km64.jpg" width="220"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="220"> | <img src="kmeans/Kunal Project exbhition km16.jpg" width="220"> | <img src="kmeans/Kunal Project exbhition km8.jpg" width="220"> |
+| <img src="kmeans/Kunal Project exbhition km64.jpg" width="440"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="440"> | <img src="kmeans/Kunal Project exbhition km16.jpg" width="220"> | <img src="kmeans/Kunal Project exbhition km8.jpg" width="220"> |
 
 
 ### All compression levels
@@ -47,22 +47,13 @@ An unsupervised machine learning project that compresses images by **colour quan
 | 32 | Kunal Project Exhibition Picture km 32 | 379 KB | 11.24% |
 | 64 | Kunal Project Exhibition Picture km 64 | 279 KB | 34.66% |
 ### Zoomed-in detail
-
 Zooming into a small region shows what is lost at each level (colour banding at low K).
 
 | Original (zoom) | K = 8 (zoom) | K = 32 (zoom) |
 |:---:|:---:|:---:|
-| images/zoom_original.jpg | <Kunal Project exbhition km8.jpg |Kunal Project exbhition km64.jpg |
+| <img src="kmeans/Kunal Project exbhition km8.jpg" width="250"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="250"> | <img src="kmeans/Kunal Project exbhition km64.jpg" width="250"> |
 
----
-Fill in your measured values (the helper script below can generate this table for you).
-Rule of thumb for the trade-off:
 
-- Lower **K** means a smaller file but visible colour banding.
-- Lower **JPEG quality** means a smaller file but blur and blocky artifacts.
-- Reduction is calculated as `(original size - compressed size) / original size x 100`.
-
----
 
 ## How it works
 
