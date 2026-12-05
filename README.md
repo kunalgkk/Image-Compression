@@ -52,15 +52,15 @@ Zooming into a small region shows what is lost at each level (colour banding at 
 
 | Original (zoom) | K = 8 (zoom) | K = 32 (zoom) |
 |:---:|:---:|:---:|
-| <img src="images/zoom_original.jpg" width="250"> | <img src="images/zoom_k8.jpg" width="250"> | <img src="images/zoom_k32.jpg" width="250"> |
+| <img src="images/zoom_original.jpg" width="250"> | <img src="Kunal Project exbhition km8.jpg" width="250"> | <img src="Kunal Project exbhition km64.jpg" width="250"> |
 
 ### Colour palette found by K-means
 
 The centroids are the final palette. Each pixel in the output uses one of these colours.
 
-| K = 4 | K = 16 | K = 64 |
-|:---:|:---:|:---:|
-| <img src="images/palette_k4.png" width="250"> | <img src="images/palette_k16.png" width="250"> | <img src="images/palette_k64.png" width="250"> |
+| K = 16 | K = 64 |
+|:---:|:---:|
+| <img src="images/palette_k4.png" width="250"> | <img src="Kunal Project exbhition km16.jpg" width="250"> | <img src="Kunal Project exbhition km64.jpg" width="250"> |
 
 ---
 
