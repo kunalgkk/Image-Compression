@@ -42,14 +42,14 @@ An unsupervised machine learning project that compresses images by **colour quan
 
 | K (colours) | Result | File size | Reduction |
 | Original (1100) | Kunal Project Exhibition Picture  | 427 KB | 0% |
-| 8| Kunal Project Exhibition Picture km 8 | 426 KB | 0.23% |
-| 16| Kunal Project Exhibition Picture km 16 | 435 KB | -1.87% |
-| 32 | Kunal Project Exhibition Picture km 32 | 379 KB | 11.24% |
-| 64 | Kunal Project Exhibition Picture km 64 | 279 KB | 34.66% |
+| 6400| Kunal Project Exhibition Picture km 64 | 426 KB | 0.23% |
+| 3200| Kunal Project Exhibition Picture km 32 | 435 KB | -1.87% |
+| 1600 | Kunal Project Exhibition Picture km 16 | 379 KB | 11.24% |
+| 800 | Kunal Project Exhibition Picture km 8 | 279 KB | 34.66% |
 ### Zoomed-in detail
 Zooming into a small region shows what is lost at each level (colour banding at low K).
 
-| Original (zoom) | K = 8 (zoom) | K = 32 (zoom) |
+| Original (zoom) | K = 800 (zoom) | K = 3200 (zoom) |
 |:---:|:---:|:---:|
 | <img src="kmeans/Kunal Project exbhition km8.jpg" width="250"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="250"> | <img src="kmeans/Kunal Project exbhition km64.jpg" width="250"> |
 
