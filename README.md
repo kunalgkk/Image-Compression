@@ -35,7 +35,7 @@ An unsupervised machine learning project that compresses images by **colour quan
 
 | Original | K = 4 colours | K = 16 colours | K = 64 colours |
 |:426KB:|:435KB:|:379KB:|:279KB:|
-| <img src="kmeans/Kunal Project exbhition km64.jpg" width="440"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="440"> | <img src="kmeans/Kunal Project exbhition km16.jpg" width="220"> | <img src="kmeans/Kunal Project exbhition km8.jpg" width="220"> |
+| <img src="kmeans/Kunal Project exbhition km64.jpg" width="450"> | <img src="kmeans/Kunal Project exbhition km32.jpg" width="450"> | <img src="kmeans/Kunal Project exbhition km16.jpg" width="450"> | <img src="kmeans/Kunal Project exbhition km8.jpg" width="450"> |
 
 
 ### All compression levels
