@@ -41,7 +41,7 @@ An unsupervised machine learning project that compresses images by **colour quan
 ### All compression levels
 
 | K (colours) | Result | File size | Reduction |
-| Original (1100) | Kunal Project Exhibition Picture | 427 KB | 0% |
+| Original (1100) | Kunal Project Exhibition Picture  | 427 KB | 0% |
 | 8| Kunal Project Exhibition Picture km 8 | 426 KB | 0.23% |
 | 16| Kunal Project Exhibition Picture km 16 | 435 KB | -1.87% |
 | 32 | Kunal Project Exhibition Picture km 32 | 379 KB | 11.24% |
@@ -52,31 +52,10 @@ Zooming into a small region shows what is lost at each level (colour banding at 
 
 | Original (zoom) | K = 8 (zoom) | K = 32 (zoom) |
 |:---:|:---:|:---:|
-| <img src="images/zoom_original.jpg" width="250"> | <img src="Kunal Project exbhition km8.jpg" width="250"> | <img src="Kunal Project exbhition km64.jpg" width="250"> |
-
-### Colour palette found by K-means
-
-The centroids are the final palette. Each pixel in the output uses one of these colours.
-
-| K = 16 | K = 64 |
-|:---:|:---:|
-| <img src="images/palette_k4.png" width="250"> | <img src="Kunal Project exbhition km16.jpg" width="250"> | <img src="Kunal Project exbhition km64.jpg" width="250"> |
+| images/zoom_original.jpg | <Kunal Project exbhition km8.jpg |Kunal Project exbhition km64.jpg |
 
 ---
-
-## Size comparison
-
 Fill in your measured values (the helper script below can generate this table for you).
-
-| K | JPEG quality | Size (KB) | Reduction | PSNR (dB) | SSIM |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Original | - | XXXX | 0% | - | 1.00 |
-| 4 | 50 | XX | XX% | XX | XX |
-| 8 | 50 | XX | XX% | XX | XX |
-| 16 | 50 | XX | XX% | XX | XX |
-| 32 | 50 | XX | XX% | XX | XX |
-| 64 | 50 | XX | XX% | XX | XX |
-
 Rule of thumb for the trade-off:
 
 - Lower **K** means a smaller file but visible colour banding.
